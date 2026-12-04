@@ -1,254 +1,112 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>ShopSphere | Secure Checkout</title>
+    <title>Shopping Cart | ShopSphere</title>
 
-    <link rel="stylesheet" href="css/checkout.css">
+    <link rel="stylesheet" href="css/cart.css">
 </head>
 
 <body>
 
     <!-- HEADER -->
-    <header class="checkout-header">
+    <header class="cart-header">
 
         <a href="index.html" class="brand">
-            ShopSphere<span>.</span>
+            Shop<span>Sphere</span>
         </a>
 
-        <div class="secure-label">
-            <span>🔒</span> Secure Checkout
+        <div class="header-right">
+            <span class="secure-text">Shopping Cart</span>
+            <a href="index.html" class="continue-link">
+                Continue Shopping
+            </a>
         </div>
-
-        <a href="cart.html" class="back-link">
-            ← Back to Cart
-        </a>
 
     </header>
 
+    <!-- MAIN -->
+    <main class="cart-page">
 
-    <!-- CHECKOUT INTRO -->
-    <main class="checkout-page">
+        <section class="cart-intro">
+            <div>
+                <p class="eyebrow">YOUR SHOPPING BAG</p>
+                <h1>Shopping Cart</h1>
+                <p>Review your selected products before checkout.</p>
+            </div>
 
-        <section class="checkout-intro">
+            <div class="cart-item-count">
+                <span id="cart-count">0</span> Items
+            </div>
+        </section>
 
-            <p class="eyebrow">SHOPSPHERE SHOPPING</p>
+        <!-- CART LAYOUT -->
+        <section class="cart-layout">
 
-            <h1>Complete Your Order</h1>
+            <!-- PRODUCTS -->
+            <div class="cart-products-section">
 
-            <p>
-                You're just one step away from completing your purchase.
-            </p>
+                <div class="cart-section-heading">
+                    <h2>Your Products</h2>
+                </div>
+
+                <div id="cart-items">
+
+                    <!-- PRODUCTS DISPLAY HERE -->
+
+                </div>
+
+            </div>
+
+            <!-- ORDER SUMMARY -->
+            <aside class="cart-summary">
+
+                <h2>Order Summary</h2>
+
+                <div class="summary-detail">
+                    <span>Items Subtotal</span>
+                    <strong id="cart-subtotal">₹0.00</strong>
+                </div>
+
+                <div class="summary-detail">
+                    <span>Delivery</span>
+                    <strong class="free-delivery">FREE</strong>
+                </div>
+
+                <div class="summary-divider"></div>
+
+                <div class="summary-total">
+                    <span>Total Amount</span>
+                    <strong id="cart-total">₹0.00</strong>
+                </div>
+
+                <button id="checkout-btn" class="checkout-btn">
+                    Proceed to Checkout
+                </button>
+
+                <a href="index.html" class="continue-shopping">
+                    Continue Shopping
+                </a>
+
+                <p class="cart-security">
+                    Your shopping cart is saved on this device.
+                </p>
+
+            </aside>
 
         </section>
 
-
-        <!-- CHECKOUT LAYOUT -->
-        <div class="checkout-layout">
-
-            <!-- CUSTOMER FORM -->
-            <form id="checkout-form" class="checkout-form">
-
-                <section class="form-section">
-
-                    <div class="section-title">
-                        <span class="step-number">01</span>
-
-                        <div>
-                            <h2>Contact Information</h2>
-                            <p>Enter your contact details.</p>
-                        </div>
-                    </div>
-
-
-                    <div class="form-group">
-                        <label for="customer-name">
-                            Full Name
-                        </label>
-
-                        <input
-                            type="text"
-                            id="customer-name"
-                            placeholder="Enter your full name"
-                            autocomplete="name"
-                            required
-                        >
-                    </div>
-
-
-                    <div class="form-grid">
-
-                        <div class="form-group">
-                            <label for="customer-phone">
-                                Phone Number
-                            </label>
-
-                            <input
-                                type="tel"
-                                id="customer-phone"
-                                placeholder="Enter phone number"
-                                autocomplete="tel"
-                                required
-                            >
-                        </div>
-
-
-                        <div class="form-group">
-                            <label for="customer-email">
-                                Email Address
-                            </label>
-
-                            <input
-                                type="email"
-                                id="customer-email"
-                                placeholder="Enter email address"
-                                autocomplete="email"
-                                required
-                            >
-                        </div>
-
-                    </div>
-
-                </section>
-
-
-                <!-- DELIVERY ADDRESS -->
-                <section class="form-section">
-
-                    <div class="section-title">
-                        <span class="step-number">02</span>
-
-                        <div>
-                            <h2>Delivery Address</h2>
-                            <p>Where should we deliver your order?</p>
-                        </div>
-                    </div>
-
-
-                    <div class="form-group">
-                        <label for="customer-address">
-                            Complete Address
-                        </label>
-
-                        <textarea
-                            id="customer-address"
-                            placeholder="House number, street, area..."
-                            rows="4"
-                            autocomplete="street-address"
-                            required
-                        ></textarea>
-                    </div>
-
-
-                    <div class="form-group">
-                        <label for="customer-city">
-                            City
-                        </label>
-
-                        <input
-                            type="text"
-                            id="customer-city"
-                            placeholder="Enter your city"
-                            autocomplete="address-level2"
-                            required
-                        >
-                    </div>
-
-                </section>
-
-
-                <!-- PAYMENT -->
-                <section class="form-section">
-
-                    <div class="section-title">
-                        <span class="step-number">03</span>
-
-                        <div>
-                            <h2>Payment Method</h2>
-                            <p>Choose your preferred payment option.</p>
-                        </div>
-                    </div>
-
-
-                    <div class="payment-options">
-
-                        <label class="payment-option">
-
-                            <input
-                                type="radio"
-                                name="payment"
-                                value="Cash on Delivery"
-                                required
-                            >
-
-                            <span class="payment-icon">💵</span>
-
-                            <span class="payment-details">
-                                <strong>Cash on Delivery</strong>
-                                <small>Pay when your order arrives</small>
-                            </span>
-
-                        </label>
-
-
-                        <label class="payment-option">
-
-                            <input
-                                type="radio"
-                                name="payment"
-                                value="Demo Online Payment"
-                                required
-                            >
-
-                            <span class="payment-icon">💳</span>
-
-                            <span class="payment-details">
-                                <strong>Online Payment</strong>
-                                <small>Demo payment option</small>
-                            </span>
-
-                        </label>
-
-                    </div>
-
-                    <p class="demo-note">
-                        Note: Online payment is currently for demonstration only.
-                    </p>
-
-                </section>
-
-
-                <!-- PLACE ORDER -->
-                <button type="submit" class="place-order-btn">
-                    Place Your Order
-                    <span>→</span>
-                </button>
-
-
-                <p class="checkout-note">
-                    🔒 Your information is used only for this demo order.
-                </p>
-
-            </form>
-
-        </div>
-
     </main>
 
-
     <!-- FOOTER -->
-    <footer class="checkout-footer">
+    <footer class="cart-footer">
         <p>© 2026 ShopSphere. All rights reserved.</p>
     </footer>
 
-
-    <!-- JAVASCRIPT -->
-    <script src="js/checkout.js"></script>
+    <script src="js/cart.js"></script>
 
 </body>
 </html>
-
