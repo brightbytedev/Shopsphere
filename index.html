@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopSphere | Online Shopping</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="main-header">
+
+        <div class="logo">
+            ShopSphere<span>.</span>
+        </div>
+
+        <!-- SEARCH BAR -->
+        <div class="search-box">
+
+            <input
+                type="search"
+                id="search-input"
+                placeholder="Search for products..."
+                autocomplete="off"
+            >
+
+            <button type="button" id="search-btn">
+                Search
+            </button>
+
+        </div>
+
+        <!-- ACCOUNT -->
+        <div class="account">
+            <span>Hello, User</span>
+            <strong>Account</strong>
+        </div>
+
+        <!-- CART -->
+        <a href="cart.html" class="cart-link">
+            🛒 Cart
+            <span id="cart-count">0</span>
+        </a>
+
+    </header>
+
+
+    <!-- CATEGORY NAVIGATION -->
+    <nav class="categories">
+
+        <a href="#" class="category-link active"
+           data-category="all">
+            All
+        </a>
+
+        <a href="#" class="category-link"
+           data-category="electronics">
+            Electronics
+        </a>
+
+        <a href="#" class="category-link"
+           data-category="fashion">
+            Fashion
+        </a>
+
+        <a href="#" class="category-link"
+           data-category="home">
+            Home
+        </a>
+
+        <a href="#" class="category-link"
+           data-category="books">
+            Books
+        </a>
+
+        <a href="#" class="category-link"
+           data-category="accessories">
+            Accessories
+        </a>
+
+    </nav>
+
+
+    <!-- MAIN PRODUCT SECTION -->
+    <main class="products-section">
+
+        <h1>Discover Our Products</h1>
+
+        <p class="section-description">
+            Find everything you need in one place.
+        </p>
+
+        <!-- SEARCH MESSAGE -->
+        <p id="search-message" aria-live="polite"></p>
+
+        <!--
+          IMPORTANT:
+          Keep this container EMPTY.
+          Products are loaded dynamically by app.js.
+        -->
+
+        <div class="product-grid" id="product-grid">
+        </div>
+
+    </main>
+
+
+    <!-- JAVASCRIPT FILES -->
+    <script src="js/products.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>
+
+
